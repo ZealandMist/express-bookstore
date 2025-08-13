@@ -1,0 +1,28 @@
+{
+  "name": "bookstore-solution",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "test": "DATABASE_URL=postgresql:///books-test jest --runInBand",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^4.16.3",
+    "jsonschema": "^1.2.4",
+    "locus": "^2.0.1",
+    "nodemon": "^3.1.10",
+    "pg": "^8.16.3"
+  },
+  "directories": {
+    "test": "tests"
+  },
+  "type": "commonjs",
+  "devDependencies": {
+    "jest": "^30.0.5",
+    "supertest": "^7.1.4"
+  }
+}
